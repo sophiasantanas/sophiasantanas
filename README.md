@@ -5,7 +5,7 @@
 
 ## About me
 
-- I'm currently studying Computer Science at UFSJ – Federal University of São João del Rei.
+- I'm currently studying Computer Science at UFSJ (Federal University of São João del Rei).
 - Interests: **Modeling, Optimization, CyberSec, Aerodesign**
 
 ---
